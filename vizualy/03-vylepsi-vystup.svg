@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="nadpis popis">
+  <title id="nadpis">Vylepšite konkrétnu vec</title>
+  <desc id="popis">Ukáž mi dve slabé miesta návrhu. Navrhni úpravu bez zmeny overených faktov.</desc>
+  <rect x="1" y="1" width="998" height="338" rx="28" fill="#f3f6fb" stroke="#b8c5dc" stroke-width="2"/>
+  <rect x="54" y="49" width="68" height="68" rx="15" fill="#15315d"/>
+  <text x="88" y="92" text-anchor="middle" fill="#fff" font-family="system-ui,Arial,sans-serif" font-size="29" font-weight="700">03</text>
+  <text x="146" y="96" fill="#15315d" font-family="system-ui,Arial,sans-serif" font-size="39" font-weight="750">Vylepšite konkrétnu vec</text>
+  <rect x="54" y="151" width="892" height="130" rx="18" fill="#fff"/>
+  <text x="82" y="207" fill="#223759" font-family="system-ui,Arial,sans-serif" font-size="29">Ukáž mi dve slabé miesta návrhu.</text>
+  <text x="82" y="252" fill="#223759" font-family="system-ui,Arial,sans-serif" font-size="29">Navrhni úpravu bez zmeny overených faktov.</text>
+</svg>
